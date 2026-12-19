@@ -176,18 +176,6 @@ permalink: /ai-artwork/
   </figure>
 
   <figure class="ai-piece">
-    <a href="/images/ai-artwork/cell_leviathan.png" target="_blank">
-      <img src="/images/ai-artwork/cell_leviathan.png"
-           alt="The Cell Leviathan">
-    </a>
-    <figcaption>
-      <span class="title">The Cell Leviathan</span>
-      Eight laws of constraint. Life begins when chemistry comes under rule — boundary, surveillance, enforcement, and the sovereign that emerges from molecular obedience.
-      <a class="download" href="/images/ai-artwork/cell_leviathan.png" download>Download</a>
-    </figcaption>
-  </figure>
-
-  <figure class="ai-piece">
     <a href="/images/ai-artwork/machiavellian_cell.png" target="_blank">
       <img src="/images/ai-artwork/machiavellian_cell.png"
            alt="The Machiavellian Cell">
@@ -202,8 +190,20 @@ permalink: /ai-artwork/
   <header class="ai-act">
     <span class="ai-act-kicker">III</span>
     <h2 class="ai-act-title">Life Across Scales</h2>
-    <p class="ai-act-sub">The object of study, from biofilm to atom.</p>
+    <p class="ai-act-sub">The object of study, from planet to atom.</p>
   </header>
+
+  <figure class="ai-piece">
+    <a href="/images/ai-artwork/multiscale_biology_digital_twin.png" target="_blank">
+      <img src="/images/ai-artwork/multiscale_biology_digital_twin.png"
+           alt="Multiscale Biology Digital Twin">
+    </a>
+    <figcaption>
+      <span class="title">Multiscale Biology Digital Twin</span>
+      Life laid out across ten scales — from environment and planet down through ecosystems, organisms, organs, tissues, tissue units, cells, microbiomes, and molecules. At each boundary a scale adapter translates and integrates, so that models composed across levels become a running digital twin for calibration, validation, inference, and what-if exploration.
+      <a class="download" href="/images/ai-artwork/multiscale_biology_digital_twin.png" download>Download</a>
+    </figcaption>
+  </figure>
 
   <figure class="ai-piece">
     <a href="/images/ai-artwork/multiscale_bacterial_zoom.png" target="_blank">
@@ -244,18 +244,6 @@ permalink: /ai-artwork/
       <span class="title">The Discovery Engine</span>
       The scientific method rendered as a machine. Six phases of inquiry — question, hypothesize, model, experiment, evaluate, synthesize — turn around a core of AI roles: an Orchestrator, a Reasoner, a Strategist, and a Knowledge Base. Each phase is watched over by the thinker who defined it — Socrates and Kuhn on questioning, Peirce and Popper on conjecture, Galileo and Newton on formal models, Bacon and Fisher on experiment, Bayes on updating from evidence, Darwin and Whewell on synthesis. A system for implementing, automating, and optimizing the cycle that turns questions and uncertainty into reliable, explanatory knowledge.
       <a class="download" href="/images/ai-artwork/the_discovery_engine.png" download>Download</a>
-    </figcaption>
-  </figure>
-
-  <figure class="ai-piece">
-    <a href="/images/ai-artwork/computational_vivarium_lab.png" target="_blank">
-      <img src="/images/ai-artwork/computational_vivarium_lab.png"
-           alt="The Computational Vivarium">
-    </a>
-    <figcaption>
-      <span class="title">The Computational Vivarium</span>
-      A laboratory built around a living cell simulation — scientists, robotic instruments, and AI holograms gathered around a central vivarium where a whole-cell model grows under glass. Measurement, computation, and interpretation brought into a single closed loop.
-      <a class="download" href="/images/ai-artwork/computational_vivarium_lab.png" download>Download</a>
     </figcaption>
   </figure>
 
